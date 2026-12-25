@@ -1,7 +1,6 @@
-# xdg-desktop-portal-cutefish
+# Mori XDG Desktop Portal
 
-The `xdg-desktop-portal` backend for Cutefish: Settings, FileChooser,
-AppChooser, Inhibit and ScreenCast.
+The `xdg-desktop-portal` backend of the Mori desktop: Settings, FileChooser, AppChooser, Inhibit and ScreenCast, so sandboxed and Flatpak applications reach the real file chooser, the real screens and the real background permission.
 
 ## Dependencies
 
@@ -35,3 +34,25 @@ ctest --test-dir build --output-on-failure
 ## License
 
 BSD-3-Clause; see [LICENSE](LICENSE).
+
+## Part of Mori OS
+
+Mori OS is a personal Linux distribution for people at home on a Mac. Its desktop
+is derived from the [Cutefish](https://github.com/cutefishos) desktop, and this
+repository is Mori's copy of
+[`cutefishos/xdg-desktop-portal`](https://github.com/cutefishos/xdg-desktop-portal).
+
+**Naming.** The package is `xdg-desktop-portal-cutefish` and the portal's `desktop_names` match the session's desktop entry. Both are lookup keys held by software outside this repository, so they stay; `provides:` and `conflicts:` in the packaging keep the portal unambiguous on a machine that has others.
+
+**Provenance.** No commit was rewritten and no licence header was changed during
+the migration, so `git log` and `git blame` in this repository still name the
+original authors. The licence terms of each component and the record of what Mori
+is built on live in
+[`mori-os`](https://github.com/Morii-OS/mori-os) — see
+[docs/architecture.md](https://github.com/Morii-OS/mori-os/blob/main/docs/architecture.md)
+for how the pieces fit.
+
+**Build.** This repository is compiled and tested by Mori's own continuous
+integration, the reusable workflows in
+[`Morii-OS/.github`](https://github.com/Morii-OS/.github), against Mori sources on
+every push and pull request.
