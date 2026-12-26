@@ -1,5 +1,5 @@
 [Unit]
-Description=Cutefish desktop portal
+Description=Mori OS desktop portal
 PartOf=graphical-session.target
 After=graphical-session.target
 
