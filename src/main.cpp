@@ -51,7 +51,7 @@ int main(int argc, char *argv[])
     quitOnSignal(loop);
 
     base::CommandLineParser parser;
-    parser.setApplicationDescription("Cutefish desktop portal backend");
+    parser.setApplicationDescription("Mori OS desktop portal backend");
     parser.setApplicationVersion(PROJECT_VERSION);
     parser.addHelpOption();
     parser.addVersionOption();
@@ -82,7 +82,7 @@ int main(int argc, char *argv[])
     }
 
     if (!bus->requestName("org.freedesktop.impl.portal.desktop.cutefish")) {
-        CF_CRITICAL(base::LogCategory::defaultCategory()) << "Cannot own the Cutefish portal service";
+        CF_CRITICAL(base::LogCategory::defaultCategory()) << "Cannot own the Mori OS portal service";
         return 1;
     }
 
