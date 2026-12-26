@@ -40,7 +40,7 @@ BSD-3-Clause; see [LICENSE](LICENSE).
 Mori OS is a personal Linux distribution for people at home on a Mac. Its desktop
 is derived from the [Cutefish](https://github.com/cutefishos) desktop, and this
 repository is Mori's copy of
-[`cutefishos/xdg-desktop-portal`](https://github.com/cutefishos/xdg-desktop-portal).
+[`cutefishos/xdg-desktop-portal-cutefish`](https://github.com/cutefishos/xdg-desktop-portal-cutefish).
 
 **Naming.** The package is `xdg-desktop-portal-cutefish` and the portal's `desktop_names` match the session's desktop entry. Both are lookup keys held by software outside this repository, so they stay; `provides:` and `conflicts:` in the packaging keep the portal unambiguous on a machine that has others.
 
